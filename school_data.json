@@ -1,0 +1,36 @@
+{
+    "student": [
+        {
+            "name": "atharv",
+            "age": 18,
+            "roll_no": 168,
+            "email": "atharv@gamil.com",
+            "grade": {
+                "student": 27.0,
+                "subject": 27.0
+            },
+            "grades": {
+                "calculus": 27.0,
+                "calculas": 27.0
+            }
+        },
+        {
+            "name": "samruddhi patil",
+            "age": 18,
+            "roll_no": 1,
+            "email": "sam@gmail.com",
+            "grade": {
+                "cuteness": 100.0
+            }
+        }
+    ],
+    "teacher": [
+        {
+            "name": "krishna murari",
+            "age": 35,
+            "emp_id": 12,
+            "email": "karsakteho@gmail.com",
+            "subject": "maths"
+        }
+    ]
+}
